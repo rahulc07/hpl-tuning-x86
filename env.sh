@@ -1,0 +1,10 @@
+export MKL_ENABLE_INSTRUCTIONS=AVX512
+export MKL_MALLOC_OPT_L2=1
+export I_MPI_FABRICS=shm
+export FI_PROVIDER=shm
+export I_MPI_PIN_DOMAIN=core
+export I_MPI_PIN_ORDER=compact
+export OMP_NUM_THREADS=4
+export MKL_NUM_THREADS=4
+export KMP_AFFINITY=granularity=fine,compact,1,0
+export KMP_BLOCKTIME=200   
